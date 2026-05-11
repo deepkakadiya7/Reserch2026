@@ -1,0 +1,2 @@
+Dataset,Domain,Task,Train Size,Test Size,Classes,Resolution
+CIFAR-100,Vision,Image Classification,50000,10000,100,"torch.Size([3, 32, 32])"

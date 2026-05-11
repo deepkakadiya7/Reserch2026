@@ -1,0 +1,3 @@
+Dataset,Domain,Task,Train Size,Test Size,Classes,Avg Nodes
+Cora,Graph,Node Classification,2708,-,7,3.9
+PROTEINS,Graph,Graph Classification,1113,-,2,39.06

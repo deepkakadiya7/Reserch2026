@@ -1,0 +1,4 @@
+Dataset,Domain,Task,Train Size,Test Size,Classes,Avg Length
+AG News,Language,Topic Classification,120000,7600,4,37.85
+SST-2,Language,Sentiment,67349,872,2,9.41
+IMDB,Language,Sentiment,25000,25000,2,233.79
